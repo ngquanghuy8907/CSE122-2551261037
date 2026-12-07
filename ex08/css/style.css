@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #333;
+    background: #fff;
+    padding: 24px 16px;
+}
+
+.container {
+    max-width: 920px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #b5cde8;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(22, 104, 193, 0.15);
+}
+
+.page-header {
+    padding: 20px 24px;
+    background: linear-gradient(180deg, #4a8bd0 0%, #2468b4 100%);
+}
+
+.page-header h1 {
+    color: #fff;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    align-items: stretch;
+}
+
+.sidebar {
+    padding: 16px 14px;
+    background: #eef3fa;
+    border-right: 1px solid #d9e6f5;
+}
+
+.sidebar-title {
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #d0ddeb;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #6f7f95;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li + li {
+    margin-top: 2px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 4px 6px;
+    border-radius: 3px;
+    font-size: 13px;
+    color: #1c5aa6;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #dbe8f8;
+    color: #0d3f78;
+}
+
+main {
+    padding: 16px 18px 20px;
+    background: #fff;
+}
+
+main section + section {
+    margin-top: 18px;
+}
+
+main h2 {
+    padding: 7px 12px;
+    border-radius: 2px;
+    background: #1668C1;
+    color: #fff;
+    font-size: 15px;
+}
+
+main article {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 16px;
+    align-items: start;
+    padding: 12px 4px;
+    border-bottom: 1px dashed #d8d8d8;
+}
+
+main article:last-of-type {
+    border-bottom: none;
+}
+
+article h3 {
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: #1668C1;
+}
+
+article p {
+    font-size: 13px;
+    line-height: 1.55;
+    color: #666;
+}
+
+article img {
+    display: block;
+    width: 140px;
+    height: auto;
+    border: 1px solid #ccc;
+    justify-self: end;
+}
+
+.back-to-top {
+    display: block;
+    padding: 6px 4px 0;
+    text-align: right;
+    font-size: 12px;
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.back-to-top:hover {
+    text-decoration: underline;
+}

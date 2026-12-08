@@ -1,87 +1,94 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    box-sizing: border-box;
 }
 
-body{
-    background:#f2f2f2;
-    font-family:Arial, Helvetica, sans-serif;
-    color:#222;
+body {
+    background-color: #F4F6F9;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 30px 15px;
+    font-size: 14px;
+    line-height: 1.6;
 }
 
-.khung-km{
-    width:860px;
-    margin:30px auto;
-    background:#FFFFFF;
-    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+.khung-km {
+    max-width: 860px;
+    background-color: #FFFFFF;
+    margin: 0 auto;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
 }
 
-header{
-    background:#C8102E;
-    color:#FFFFFF;
-    padding:14px;
-    text-align:center;
-    font-size:22px;
-    font-weight:700;
+header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
 }
 
-.dai-phu{
-    background:#FBE3E8;
-    color:#C8102E;
-    padding:7px;
-    text-align:center;
-    font-weight:700;
-    font-size:14px;
+header h1 {
+    margin: 0;
+    font-size: 22px;
 }
 
-.noi-dung{
-    display:grid;
-    grid-template-columns:1fr 1px 1fr;
-    gap:0 20px;
-    padding:20px;
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+    font-size: 15px;
 }
 
-.divider{
-    background:#d9d9d9;
+.phan-than {
+    padding: 20px;
 }
 
-.cot-trai,
-.cot-phai{
-    font-size:14px;
-    line-height:1.6;
+.cot-phai {
+    float: right;
+    width: 50%;
+    padding-right: 20px;
+    border-left: 1px solid #e9e9e9;
+    margin-bottom: 15px;
 }
 
-.cot-trai{
-    display:flow-root;
+.cot-phai img {
+    float: right;
+    width: 170px;
+    margin: 0 0 10px 14px;
 }
 
-.cot-trai img{
-    float:right;
-    width:200px;
-    margin:0 0 10px 15px;
+.cot-trai {
+    clear: both;
+    width: 55%;
+    padding-right: 24px;
 }
 
-h3{
-    color:#C8102E;
-    font-size:14px;
-    font-weight:700;
-    margin-bottom:6px;
+.muc-chinh {
+    color: #C8102E;
+    font-size: 15px;
+    margin: 0 0 8px 0;
 }
 
-ul{
-    margin:0 0 16px 18px;
-    list-style:square;
+.muc-chinh::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border: 1.5px solid #C8102E;
+    margin-right: 6px;
+    vertical-align: middle;
+    margin-top: -2px;
 }
 
-li{
-    margin-bottom:8px;
+.cot-trai .muc-chinh:not(:first-of-type) {
+    margin-top: 16px;
 }
 
-li::marker{
-    color:#C8102E;
+ul {
+    margin: 0 0 10px 0;
+    padding-left: 18px;
 }
 
-strong{
-    color:#000;
+li {
+    margin-bottom: 6px;
 }

@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.the-form header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+.the-form header h1 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.the-form header p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+form {
+    padding: 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.nhom-nhap label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.nhom-nhap input,
+.nhom-nhap select,
+.nhom-nhap textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0f172a;
+    background-color: #ffffff;
+}
+
+.nhom-nhap input:focus,
+.nhom-nhap select:focus,
+.nhom-nhap textarea:focus {
+    outline: none;
+    border-color: #0f766e;
+}
+
+.nhom-checkbox {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    font-size: 13px;
+    color: #334155;
+}
+
+.nhom-checkbox input[type="checkbox"] {
+    grid-column: 2;
+    justify-self: center;
+    cursor: pointer;
+}
+
+.nhom-checkbox label {
+    grid-column: 3;
+    justify-self: end;
+    cursor: pointer;
+}
+
+.nhom-nut {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.nhom-nut button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.nut-gui:hover {
+    background-color: #0d645d;
+}
+
+.nut-nhap-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.nut-nhap-lai:hover {
+    background-color: #cbd5e1;
+}

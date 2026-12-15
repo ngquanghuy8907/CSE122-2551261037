@@ -4,7 +4,7 @@
 - **Mã sinh viên:** `2551261037`
 - **Repository:** [CSE122-2551261037](https://github.com/ngquanghuy8907/CSE122-2551261037)
 
-## Danh sách bài tập (`ex01` – `ex11`)
+## Danh sách bài tập (`ex01` – `ex16`)
 
 | Thư mục | Tên bài tập | Mô tả |
 | :--- | :--- | :--- |
@@ -19,6 +19,11 @@
 | `ex09/` | Hồ sơ cá nhân trực tuyến (CV Online) | Layout 2 cột 860px, phân cấp heading `h1 -> h2`, `aria-hidden`, class tiếng Anh & responsive |
 | `ex10/` | Biểu mẫu liên hệ khách hàng | Sửa bố cục 2 cột hàng 2 (`Số điện thoại` + `Chủ đề`), sửa `for`/`id`, `lang="vi"`, chính tả & responsive |
 | `ex11/` | Thư viện ảnh danh thắng Việt Nam | Semantic `<figure>` / `<figcaption>`, CSS Grid 3×2 responsive, class tiếng Anh & CSS variables |
+| `ex12/` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | Tính thứ bằng `Intl.DateTimeFormat('vi-VN')`, lời chào theo buổi, nền `Nen.gif`, kiểm tra ngày hợp lệ |
+| `ex13/` | Đồng hồ số điện tử thời gian thực | Hiển thị LED 7 thanh bằng ảnh `00.gif`–`09.gif` và `haicham.gif`, cập nhật mỗi giây qua `setInterval` |
+| `ex14/` | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | Kết xuất thẻ kỳ quan từ mảng dữ liệu JS, lưới CSS Grid 3 cột responsive, dải tiêu đề xanh lá – vàng |
+| `ex15/` | Ứng dụng Máy tính bỏ túi đơn giản | Bàn phím lưới 4 cột (`0` chiếm 2 cột), parser biểu thức an toàn (Shunting-Yard), hỗ trợ bàn phím |
+| `ex16/` | Ứng dụng Quản lý danh sách việc cần làm | Quản lý mảng công việc JS: thêm, đánh dấu hoàn thành, xoá và đếm số việc chưa hoàn thành |
 
 ## Cấu trúc chuẩn mỗi bài tập
 
@@ -27,5 +32,7 @@ exXX/
 ├── index.html
 ├── css/
 │   └── style.css
+├── js/            (nếu bài có JavaScript)
+│   └── script.js
 └── images/        (nếu bài có sử dụng hình ảnh)
 ```

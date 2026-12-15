@@ -4,7 +4,7 @@
 - **Mã sinh viên:** `2551261037`
 - **Repository:** [CSE122-2551261037](https://github.com/ngquanghuy8907/CSE122-2551261037)
 
-## Danh sách bài tập (`ex01` – `ex16`)
+## Danh sách bài tập (`ex01` – `ex19`)
 
 | Thư mục | Tên bài tập | Mô tả |
 | :--- | :--- | :--- |
@@ -24,6 +24,9 @@
 | `ex14/` | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | Kết xuất thẻ kỳ quan từ mảng dữ liệu JS, lưới CSS Grid 3 cột responsive, dải tiêu đề xanh lá – vàng |
 | `ex15/` | Ứng dụng Máy tính bỏ túi đơn giản | Bàn phím lưới 4 cột (`0` chiếm 2 cột), parser biểu thức an toàn (Shunting-Yard), hỗ trợ bàn phím |
 | `ex16/` | Ứng dụng Quản lý danh sách việc cần làm | Quản lý mảng công việc JS: thêm, đánh dấu hoàn thành, xoá và đếm số việc chưa hoàn thành |
+| `ex17/` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript | Form đăng ký 4 trường với client-side validation (RegEx email, đối chiếu mật khẩu), viền xanh/đỏ trực quan |
+| `ex18/` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | Bố cục Grid `2fr 1fr`, drop cap đoạn đầu (`:first-of-type`), hộp `<aside>` danh sách `columns: 2` |
+| `ex19/` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | Bố cục 2 cột `300px 1fr`, tiêu đề `text-shadow` kép, khung viền nét đứt `#E07B00` & tô nổi bật địa danh |
 
 ## Cấu trúc chuẩn mỗi bài tập
 

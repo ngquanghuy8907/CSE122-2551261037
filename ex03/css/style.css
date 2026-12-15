@@ -1,3 +1,11 @@
+:root {
+    --primary-color: #0b3d5c;
+    --bg-sky: #7ec8e3;
+    --bg-sea: #0a5c8a;
+    --bg-card: #FFFFFF;
+    --text-white: #FFFFFF;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -9,41 +17,49 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+    background: linear-gradient(180deg, var(--bg-sky), var(--bg-sea));
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.bai-viet {
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.article-card {
     width: 820px;
     max-width: 100%;
     padding: 28px;
-    background: rgba(255, 255, 255, 0.95);
+    background-color: var(--bg-card);
     border-radius: 10px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 }
 
-.bai-viet::after {
+.article-card::after {
     content: "";
     display: block;
     clear: both;
 }
 
-.bai-viet h1 {
+.article-card h1 {
     margin: 0 0 20px;
-    color: #0b3d5c;
+    color: var(--primary-color);
     font-size: 28px;
     text-align: center;
 }
 
-.sapo {
+.lead {
     margin: 0 0 22px;
     padding: 14px 18px;
-    background-color: #0b3d5c;
-    color: #FFFFFF;
+    background-color: var(--primary-color);
+    color: var(--text-white);
     font-style: italic;
     border-radius: 6px;
+    line-height: 1.6;
 }
 
-.anh {
+.article-image {
     width: 260px;
     max-width: 100%;
     height: auto;
@@ -52,21 +68,42 @@ body {
     border-radius: 6px;
 }
 
-.than-bai {
+.article-body {
     margin: 0 0 18px;
     line-height: 1.8;
     text-align: justify;
 }
 
-.than-bai:last-child {
+.article-body:last-child {
     margin-bottom: 0;
 }
 
-.than-bai::first-letter {
+.article-body::first-letter {
     float: left;
-    color: #0b3d5c;
+    color: var(--primary-color);
     font-size: 3rem;
     font-weight: bold;
     line-height: 0.85;
     padding: 0.1rem 0.4rem 0 0;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 14px;
+    }
+
+    .article-card {
+        padding: 20px;
+    }
+
+    .article-card h1 {
+        font-size: 22px;
+    }
+
+    .article-image {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 0 0 16px;
+    }
 }

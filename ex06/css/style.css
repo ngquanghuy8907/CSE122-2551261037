@@ -1,44 +1,107 @@
+:root {
+    --bg-page: #FAF3E0;
+    --primary-orange: #E65100;
+    --row-alt: #FDF8EF;
+    --border-color: #E0D6C2;
+    --bg-white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     padding: 24px;
-    background-color: #FAF3E0;
+    background-color: var(--bg-page);
     font-family: "Times New Roman", Times, serif;
 }
-h1{
-    color: #E65100;
+
+.page-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: var(--primary-orange);
     font-size: 26px;
     text-align: center;
+    margin: 0 0 20px;
 }
-.bo-cuc{
+
+.layout {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
     align-items: start;
 }
-.cot-anh img{
+
+.image-col img {
     display: block;
     width: 100%;
     height: auto;
+    border-radius: 6px;
 }
-table{
+
+table {
     width: 100%;
-    background-color: #FFFFFF;
+    background-color: var(--bg-white);
     border-collapse: collapse;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
-thead th{
-    background-color: #E65100;
-    color: #FFFFFF;
+
+caption {
+    margin-bottom: 8px;
+    font-style: italic;
+    color: #5D4037;
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--primary-orange);
+    color: var(--bg-white);
+    font-weight: bold;
     padding: 9px 12px;
     text-align: left;
 }
-thead th:first-child{
+
+thead th:first-child {
     width: 60px;
     text-align: center;
 }
-tbody td{
+
+tbody td {
     padding: 7px 12px;
-    border-bottom: 1px solid #E0D6C2;
+    border-bottom: 1px solid var(--border-color);
 }
-tbody tr:nth-child(odd)  { background-color: #FFFFFF; }   
-tbody tr:nth-child(even) { background-color: #FDF8EF; }   
+
+tbody td:first-child {
+    text-align: center;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: var(--bg-white);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--row-alt);
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 14px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .image-col img {
+        max-width: 240px;
+        margin: 0 auto;
+    }
+}

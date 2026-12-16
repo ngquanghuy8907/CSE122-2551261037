@@ -165,3 +165,10 @@ body {
         font-size: 28px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #020617;
+        --calc-bg: #111827;
+    }
+}

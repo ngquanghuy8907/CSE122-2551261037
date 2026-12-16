@@ -136,3 +136,14 @@ body {
         columns: 1;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --text-main: #e2e8f0;
+        --aside-bg: #052e16;
+        --accent-orange: #fb923c;
+        --accent-green: #4ade80;
+    }
+}

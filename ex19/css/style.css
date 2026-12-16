@@ -104,3 +104,13 @@ body {
         padding: 16px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-box: #1e293b;
+        --text-main: #e2e8f0;
+        --gold-title: #facc15;
+        --keyword-red: #f87171;
+    }
+}

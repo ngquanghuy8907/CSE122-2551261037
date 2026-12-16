@@ -16,11 +16,13 @@
             inputEl.classList.add("is-valid");
             inputEl.setAttribute("aria-invalid", "false");
             feedbackEl.classList.add("is-valid");
+            feedbackEl.removeAttribute("role");
             feedbackEl.textContent = message;
         } else {
             inputEl.classList.add("is-invalid");
             inputEl.setAttribute("aria-invalid", "true");
             feedbackEl.classList.add("is-invalid");
+            feedbackEl.setAttribute("role", "alert");
             feedbackEl.textContent = message;
         }
     }
@@ -103,55 +105,59 @@
         statusEl.classList.remove("is-success");
     }
 
-    fullNameInput.addEventListener("input", function () {
-        clearStatus();
-        validateFullName();
-    });
-
-    emailInput.addEventListener("input", function () {
-        clearStatus();
-        validateEmail();
-    });
-
-    passwordInput.addEventListener("input", function () {
-        clearStatus();
-        validatePassword();
-        if (
-            confirmPasswordInput.value.length > 0 ||
-            confirmPasswordInput.classList.contains("is-valid") ||
-            confirmPasswordInput.classList.contains("is-invalid")
-        ) {
-            validateConfirmPassword();
-        }
-    });
-
-    confirmPasswordInput.addEventListener("input", function () {
-        clearStatus();
-        validateConfirmPassword();
-    });
-
-    formEl.addEventListener("submit", function (event) {
-        event.preventDefault();
-
-        const results = [
-            { input: fullNameInput, ok: validateFullName() },
-            { input: emailInput, ok: validateEmail() },
-            { input: passwordInput, ok: validatePassword() },
-            { input: confirmPasswordInput, ok: validateConfirmPassword() }
-        ];
-
-        const firstInvalid = results.find(function (item) {
-            return !item.ok;
+    function init() {
+        fullNameInput.addEventListener("input", function () {
+            clearStatus();
+            validateFullName();
         });
 
-        if (firstInvalid) {
+        emailInput.addEventListener("input", function () {
             clearStatus();
-            firstInvalid.input.focus();
-            return;
-        }
+            validateEmail();
+        });
 
-        statusEl.textContent = "✓ Đăng ký tài khoản thành công!";
-        statusEl.classList.add("is-success");
-        statusEl.hidden = false;
-    });
+        passwordInput.addEventListener("input", function () {
+            clearStatus();
+            validatePassword();
+            if (
+                confirmPasswordInput.value.length > 0 ||
+                confirmPasswordInput.classList.contains("is-valid") ||
+                confirmPasswordInput.classList.contains("is-invalid")
+            ) {
+                validateConfirmPassword();
+            }
+        });
+
+        confirmPasswordInput.addEventListener("input", function () {
+            clearStatus();
+            validateConfirmPassword();
+        });
+
+        formEl.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const results = [
+                { input: fullNameInput, ok: validateFullName() },
+                { input: emailInput, ok: validateEmail() },
+                { input: passwordInput, ok: validatePassword() },
+                { input: confirmPasswordInput, ok: validateConfirmPassword() }
+            ];
+
+            const firstInvalid = results.find(function (item) {
+                return !item.ok;
+            });
+
+            if (firstInvalid) {
+                clearStatus();
+                firstInvalid.input.focus();
+                return;
+            }
+
+            statusEl.textContent = "✓ Đăng ký tài khoản thành công!";
+            statusEl.classList.add("is-success");
+            statusEl.hidden = false;
+        });
+    }
+
+    document.addEventListener("DOMContentLoaded", init);
 })();

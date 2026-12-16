@@ -1,11 +1,13 @@
 :root {
     --primary-purple: #6d28d9;
     --primary-purple-hover: #5b21b6;
+    --check-border: #6d28d9;
     --border-dashed: #ede9fe;
     --text-done: #9ca3af;
     --delete-bg: #fde2e2;
     --delete-bg-hover: #fecaca;
     --delete-text: #b91c1c;
+    --error-text: #b91c1c;
     --bg-page: #f5f3ff;
     --bg-card: #FFFFFF;
     --text-main: #1f2937;
@@ -114,8 +116,15 @@ body {
 .btn-add:focus-visible,
 .btn-delete:focus-visible,
 .todo-toggle:focus-visible {
-    outline: 2px solid var(--primary-purple);
+    outline: 2px solid var(--check-border);
     outline-offset: 2px;
+}
+
+.todo-error {
+    padding: 0 24px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--error-text);
 }
 
 .todo-list {
@@ -154,7 +163,7 @@ body {
     width: 20px;
     height: 20px;
     flex-shrink: 0;
-    border: 2px solid var(--primary-purple);
+    border: 2px solid var(--check-border);
     border-radius: 5px;
     display: inline-flex;
     align-items: center;
@@ -227,6 +236,10 @@ body {
         padding: 0 16px;
     }
 
+    .todo-error {
+        padding: 0 16px 10px;
+    }
+
     .todo-form {
         flex-direction: column;
     }
@@ -241,11 +254,13 @@ body {
         --bg-page: #0f172a;
         --bg-card: #1e293b;
         --text-main: #e2e8f0;
+        --check-border: #a78bfa;
         --border-dashed: #334155;
         --border-input: #475569;
         --delete-bg: #7f1d1d;
         --delete-bg-hover: #991b1b;
         --delete-text: #fecaca;
+        --error-text: #fca5a5;
     }
 
     .todo-form input {

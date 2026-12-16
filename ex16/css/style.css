@@ -235,3 +235,25 @@ body {
         width: 100%;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --text-main: #e2e8f0;
+        --border-dashed: #334155;
+        --border-input: #475569;
+        --delete-bg: #7f1d1d;
+        --delete-bg-hover: #991b1b;
+        --delete-text: #fecaca;
+    }
+
+    .todo-form input {
+        background-color: #0f172a;
+    }
+
+    .todo-footer {
+        background-color: #0f172a;
+        color: #94a3b8;
+    }
+}

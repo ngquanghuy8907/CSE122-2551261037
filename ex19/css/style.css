@@ -1,5 +1,6 @@
 :root {
     --gold-title: #C9A227;
+    --gold-shadow: #8a6d14;
     --dashed-orange: #E07B00;
     --keyword-red: #C62828;
     --bg-page: #fdfaf5;
@@ -46,6 +47,12 @@ body {
     border-radius: 8px;
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
     object-fit: cover;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.landmark-media img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.24);
 }
 
 .landmark-content h1 {
@@ -54,7 +61,7 @@ body {
     font-weight: 700;
     margin-bottom: 16px;
     line-height: 1.3;
-    text-shadow: 1px 1px 0 #8a6d14, 2px 3px 6px rgba(0, 0, 0, 0.22);
+    text-shadow: 1px 1px 0 var(--gold-shadow), 2px 3px 6px rgba(0, 0, 0, 0.22);
 }
 
 .content-box {
@@ -111,6 +118,7 @@ body {
         --bg-box: #1e293b;
         --text-main: #e2e8f0;
         --gold-title: #facc15;
+        --gold-shadow: #854d0e;
         --keyword-red: #f87171;
     }
 }

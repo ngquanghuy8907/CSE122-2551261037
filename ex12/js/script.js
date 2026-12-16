@@ -11,6 +11,7 @@
     const greetingText = document.getElementById("greeting-text");
     const formError = document.getElementById("form-error");
 
+    const INTEGER_PATTERN = /^\d+$/;
     const weekdayFormatter = new Intl.DateTimeFormat("vi-VN", { weekday: "long" });
 
     function getGreetingByHour(hour) {
@@ -21,6 +22,10 @@
             return "Chào buổi chiều!";
         }
         return "Chào buổi tối!";
+    }
+
+    function updateGreeting() {
+        greetingText.textContent = getGreetingByHour(new Date().getHours());
     }
 
     function formatWeekday(dateObj) {
@@ -36,6 +41,14 @@
         displayMonth.textContent = `Tháng ${month}`;
         displayDay.textContent = String(day);
         displayWeekday.textContent = formatWeekday(dateObj);
+    }
+
+    function parseStrictInt(rawValue) {
+        const trimmed = rawValue.trim();
+        if (!INTEGER_PATTERN.test(trimmed)) {
+            return Number.NaN;
+        }
+        return Number(trimmed);
     }
 
     function isValidCalendarDate(day, month, year) {
@@ -54,19 +67,29 @@
         );
     }
 
+    function setInputsAriaInvalid(isInvalid) {
+        const value = isInvalid ? "true" : "false";
+        inputDay.setAttribute("aria-invalid", value);
+        inputMonth.setAttribute("aria-invalid", value);
+        inputYear.setAttribute("aria-invalid", value);
+    }
+
     function showError(message) {
         formError.textContent = message;
         formError.hidden = false;
+        setInputsAriaInvalid(true);
     }
 
     function clearError() {
         formError.textContent = "";
         formError.hidden = true;
+        setInputsAriaInvalid(false);
     }
 
     function init() {
         const now = new Date();
-        greetingText.textContent = getGreetingByHour(now.getHours());
+        updateGreeting();
+        setInterval(updateGreeting, 60000);
 
         const todayDay = now.getDate();
         const todayMonth = now.getMonth() + 1;
@@ -75,25 +98,26 @@
         inputDay.value = todayDay;
         inputMonth.value = todayMonth;
         inputYear.value = todayYear;
+        setInputsAriaInvalid(false);
 
         renderCalendar(todayDay, todayMonth, todayYear);
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const day = parseStrictInt(inputDay.value);
+            const month = parseStrictInt(inputMonth.value);
+            const year = parseStrictInt(inputYear.value);
+
+            if (!isValidCalendarDate(day, month, year)) {
+                showError("Ngày, tháng hoặc năm không hợp lệ. Vui lòng nhập số nguyên hợp lệ!");
+                return;
+            }
+
+            clearError();
+            renderCalendar(day, month, year);
+        });
     }
 
-    form.addEventListener("submit", function (event) {
-        event.preventDefault();
-
-        const day = Number.parseInt(inputDay.value, 10);
-        const month = Number.parseInt(inputMonth.value, 10);
-        const year = Number.parseInt(inputYear.value, 10);
-
-        if (!isValidCalendarDate(day, month, year)) {
-            showError("Ngày, tháng hoặc năm không hợp lệ. Vui lòng kiểm tra lại!");
-            return;
-        }
-
-        clearError();
-        renderCalendar(day, month, year);
-    });
-
-    init();
+    document.addEventListener("DOMContentLoaded", init);
 })();

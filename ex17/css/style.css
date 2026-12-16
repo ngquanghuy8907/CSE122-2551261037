@@ -51,7 +51,7 @@ body {
 }
 
 .form-header h1 {
-    color: var(--primary-orange);
+    color: var(--heading-orange, var(--primary-orange));
     font-size: 24px;
     font-weight: 700;
     margin-bottom: 6px;
@@ -174,10 +174,17 @@ body {
         --bg-page: #0f172a;
         --bg-card: #1e293b;
         --border-card: #7c2d12;
+        --heading-orange: #fb923c;
         --text-main: #e2e8f0;
         --text-muted: #94a3b8;
         --border-input: #475569;
         --valid-bg: #0f172a;
         --error-bg: #450a0a;
+    }
+
+    .form-status.is-success {
+        background-color: #052e16;
+        color: #86efac;
+        border-color: #166534;
     }
 }

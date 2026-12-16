@@ -8,7 +8,7 @@
     let justEvaluated = false;
 
     function tokenize(rawExpr) {
-        const cleaned = rawExpr.replace(/\s+/g, "");
+        const cleaned = rawExpr.replace(/\s+/g, "").replace(/-/g, "−");
         const tokens = [];
         let i = 0;
 
@@ -212,7 +212,7 @@
             if (BINARY_OPS.has(val) || val === "%") {
                 expression = resultEl.textContent === "Lỗi chia 0" || resultEl.textContent === "Lỗi"
                     ? ""
-                    : resultEl.textContent;
+                    : resultEl.textContent.replace(/-/g, "−");
             } else {
                 expression = "";
             }
@@ -296,52 +296,56 @@
         }
     }
 
-    keypadEl.addEventListener("click", function (event) {
-        const btn = event.target.closest("button");
-        if (!btn) {
-            return;
-        }
-
-        const action = btn.dataset.action;
-        if (action === "clear") {
-            handleClear();
-            return;
-        }
-        if (action === "paren") {
-            handleParenthesis();
-            return;
-        }
-        if (action === "equals") {
-            handleEquals();
-            return;
-        }
-
-        if (btn.dataset.value) {
-            appendValue(btn.dataset.value);
-        }
-    });
-
-    document.addEventListener("keydown", function (event) {
-        const key = event.key;
-        if ((key >= "0" && key <= "9") || key === "." || key === "%" || key === "(" || key === ")" || key === "+") {
-            appendValue(key);
-        } else if (key === "-") {
-            appendValue("−");
-        } else if (key === "*") {
-            appendValue("×");
-        } else if (key === "/") {
-            event.preventDefault();
-            appendValue("÷");
-        } else if (key === "Enter" || key === "=") {
-            event.preventDefault();
-            handleEquals();
-        } else if (key === "Escape") {
-            handleClear();
-        } else if (key === "Backspace") {
-            if (!justEvaluated && expression.length > 0) {
-                expression = expression.slice(0, -1);
-                updateDisplay();
+    function init() {
+        keypadEl.addEventListener("click", function (event) {
+            const btn = event.target.closest("button");
+            if (!btn) {
+                return;
             }
-        }
-    });
+
+            const action = btn.dataset.action;
+            if (action === "clear") {
+                handleClear();
+                return;
+            }
+            if (action === "paren") {
+                handleParenthesis();
+                return;
+            }
+            if (action === "equals") {
+                handleEquals();
+                return;
+            }
+
+            if (btn.dataset.value) {
+                appendValue(btn.dataset.value);
+            }
+        });
+
+        document.addEventListener("keydown", function (event) {
+            const key = event.key;
+            if ((key >= "0" && key <= "9") || key === "." || key === "%" || key === "(" || key === ")" || key === "+") {
+                appendValue(key);
+            } else if (key === "-") {
+                appendValue("−");
+            } else if (key === "*") {
+                appendValue("×");
+            } else if (key === "/") {
+                event.preventDefault();
+                appendValue("÷");
+            } else if (key === "Enter" || key === "=") {
+                event.preventDefault();
+                handleEquals();
+            } else if (key === "Escape") {
+                handleClear();
+            } else if (key === "Backspace") {
+                if (!justEvaluated && expression.length > 0) {
+                    expression = expression.slice(0, -1);
+                    updateDisplay();
+                }
+            }
+        });
+    }
+
+    document.addEventListener("DOMContentLoaded", init);
 })();

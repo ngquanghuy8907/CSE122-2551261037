@@ -187,3 +187,26 @@ body {
         width: 100%;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-red: #f87171;
+        --color-blue: #60a5fa;
+        --card-bg: rgba(30, 41, 59, 0.96);
+        --sheet-bg: #0f172a;
+        --sheet-border: #334155;
+        --btn-bg: #2563eb;
+        --btn-hover: #1d4ed8;
+        --text-dark: #e2e8f0;
+    }
+
+    body {
+        background-color: #0b1120;
+        background-blend-mode: multiply;
+    }
+
+    .form-field input {
+        background-color: #1e293b;
+        border-color: #475569;
+    }
+}

@@ -86,6 +86,12 @@ body {
     display: block;
     border-radius: 8px;
     object-fit: cover;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.article-media img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
 }
 
 .southern-flavors {
@@ -94,6 +100,11 @@ body {
     border: 2px solid var(--accent-green);
     background-color: var(--aside-bg);
     border-radius: 8px;
+    transition: box-shadow 0.25s ease;
+}
+
+.southern-flavors:hover {
+    box-shadow: 0 6px 16px rgba(46, 125, 50, 0.12);
 }
 
 .southern-flavors h2 {

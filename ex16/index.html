@@ -18,9 +18,10 @@
 
             <form class="todo-form" id="todo-form">
                 <label for="todo-input" class="sr-only">Nhập việc cần làm mới</label>
-                <input type="text" id="todo-input" name="task" placeholder="Hoàn thành bài tập Lập trình Web" autocomplete="off">
+                <input type="text" id="todo-input" name="task" placeholder="Hoàn thành bài tập Lập trình Web" aria-describedby="todo-error" autocomplete="off">
                 <button type="submit" class="btn-add">Thêm</button>
             </form>
+            <p class="todo-error" id="todo-error" role="alert" hidden></p>
 
             <ul class="todo-list" id="todo-list" aria-label="Danh sách công việc"></ul>
 

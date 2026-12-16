@@ -168,3 +168,16 @@ body {
         font-size: 21px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --border-card: #7c2d12;
+        --text-main: #e2e8f0;
+        --text-muted: #94a3b8;
+        --border-input: #475569;
+        --valid-bg: #0f172a;
+        --error-bg: #450a0a;
+    }
+}

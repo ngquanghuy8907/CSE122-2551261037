@@ -28,8 +28,10 @@ Mỗi bài tập nằm trong một thư mục độc lập `exXX/` và không c�
    - `ex15/`: Máy tính bỏ túi hỗ trợ click chuột và gõ bàn phím (`Enter` tính kết quả, `Esc` xóa, `Backspace` lùi).
    - `ex16/`: To-do List cho phép thêm việc, click để đánh dấu hoàn thành, nhấn **Xoá** và đếm tự động số việc chưa xong.
    - `ex17/`: Form đăng ký kiểm tra hợp lệ theo thời gian thực khi nhập (`input`) và khi nhấn **Đăng ký** (`submit`).
+   - `ex20/`: Chọn từng nút trong 13 hiệu ứng CSS3 Filter / Transform / SVG Wave để xem biến đổi trực tiếp trên ảnh.
+   - `ex22/`: Bấm nút gạt viên thuốc ở góc trên bên phải để chuyển đổi giao diện Sáng / Tối (`:root` / `body.toi`).
 
-## Danh sách bài tập (`ex01` – `ex19`)
+## Danh sách bài tập (`ex01` – `ex23`)
 
 | Thư mục | Tên bài tập | Mô tả | Tài liệu |
 | :--- | :--- | :--- | :--- |
@@ -52,6 +54,10 @@ Mỗi bài tập nằm trong một thư mục độc lập `exXX/` và không c�
 | `ex17/` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript | Form đăng ký 4 trường với client-side validation (RegEx email, đối chiếu mật khẩu), viền xanh/đỏ & dark mode | [ex17/README.md](ex17/README.md) |
 | `ex18/` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | Bố cục Grid `2fr 1fr`, drop cap đoạn đầu (`:first-of-type`), hộp `<aside>` `columns: 2` & dark mode | [ex18/README.md](ex18/README.md) |
 | `ex19/` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | Bố cục 2 cột `300px 1fr`, tiêu đề `text-shadow` kép, khung viền nét đứt `#E07B00` & dark mode | [ex19/README.md](ex19/README.md) |
+| `ex20/` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | 13 hiệu ứng `filter`/`transform`/SVG `<filter id="song">`, chữ ánh kim `background-clip: text`, chuyển mượt | [ex20/README.md](ex20/README.md) |
+| `ex21/` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Chia 4 vùng `banner`, `menu`, `main`, `qc` bằng `grid-template-areas`, responsive 1 cột & dark mode | [ex21/README.md](ex21/README.md) |
+| `ex22/` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | Hệ thống biến `:root` và `body.toi`, nút gạt `64×32`, `transition` mượt, lưu `localStorage` | [ex22/README.md](ex22/README.md) |
+| `ex23/` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới 3 cột 6 danh thắng, phóng to `scale(1.12)` mượt với `overflow: hidden` & lớp phủ gradient | [ex23/README.md](ex23/README.md) |
 
 ## Minh họa & Demo (Preview)
 

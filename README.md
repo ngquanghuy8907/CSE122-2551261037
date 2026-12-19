@@ -30,8 +30,9 @@ Mỗi bài tập nằm trong một thư mục độc lập `exXX/` và không c�
    - `ex17/`: Form đăng ký kiểm tra hợp lệ theo thời gian thực khi nhập (`input`) và khi nhấn **Đăng ký** (`submit`).
    - `ex20/`: Chọn từng nút trong 13 hiệu ứng CSS3 Filter / Transform / SVG Wave để xem biến đổi trực tiếp trên ảnh.
    - `ex22/`: Bấm nút gạt viên thuốc ở góc trên bên phải để chuyển đổi giao diện Sáng / Tối (`:root` / `body.toi`).
+   - `ex25/`–`ex27/`: Cần kết nối Internet để nạp CDN **Bootstrap 6 (`6.0.0-alpha.2`)**; thử thu nhỏ trình duyệt để kiểm tra Drawer (`ex25`), điền & gửi form CLB (`ex26`), hoặc nhấn **Chi tiết** / Accordion (`ex27`).
 
-## Danh sách bài tập (`ex01` – `ex23`)
+## Danh sách bài tập (`ex01` – `ex27`)
 
 | Thư mục | Tên bài tập | Mô tả | Tài liệu |
 | :--- | :--- | :--- | :--- |
@@ -58,6 +59,10 @@ Mỗi bài tập nằm trong một thư mục độc lập `exXX/` và không c�
 | `ex21/` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Chia 4 vùng `banner`, `menu`, `main`, `qc` bằng `grid-template-areas`, responsive 1 cột & dark mode | [ex21/README.md](ex21/README.md) |
 | `ex22/` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | Hệ thống biến `:root` và `body.toi`, nút gạt `64×32`, `transition` mượt, lưu `localStorage` | [ex22/README.md](ex22/README.md) |
 | `ex23/` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới 3 cột 6 danh thắng, phóng to `scale(1.12)` mượt với `overflow: hidden` & lớp phủ gradient | [ex23/README.md](ex23/README.md) |
+| `ex24/` | Bảng giá dịch vụ 3 gói chuyên nghiệp | CSS thuần (không Bootstrap), lưới 3 cột, nổi bật `.plan.hot` (`#4f46e5`, `translateY(-10px)`) & dark mode | [ex24/README.md](ex24/README.md) |
+| `ex25/` | Trang du lịch với Navbar & Grid (Bootstrap 6) | Nâng cấp từ Bootstrap 5.3 lên `6.0.0-alpha.2`, Drawer menu, `md:col-4`, 3 thẻ địa danh & dark mode | [ex25/README.md](ex25/README.md) |
+| `ex26/` | Form đăng ký CLB Lập trình Web (Bootstrap 6) | `form.row.g-5`, `md:col-6`, kiểm tra hợp lệ JS (RegEx mã SV & email), `.alert.theme-success` & dark mode | [ex26/README.md](ex26/README.md) |
+| `ex27/` | Trang sản phẩm du lịch: Card, Dialog & Accordion | Bootstrap 6 `sm:col-6 lg:col-4`, `<dialog>` cập nhật động qua `show.bs.dialog`, `<details name="ac">` | [ex27/README.md](ex27/README.md) |
 
 ## Minh họa & Demo (Preview)
 

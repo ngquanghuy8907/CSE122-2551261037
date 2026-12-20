@@ -25,9 +25,27 @@
     opacity: 0.9;
 }
 
+.nav-link:active,
+button:active {
+    transform: translateY(1px);
+}
+
 button:focus-visible {
     outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-item,
+    .nav-link,
+    button {
+        transition: none;
+    }
+
+    .nav-link:active,
+    button:active {
+        transform: none;
+    }
 }
 
 @media (max-width: 600px) {

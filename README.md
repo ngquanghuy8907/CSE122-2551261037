@@ -30,9 +30,9 @@ Mỗi bài tập nằm trong một thư mục độc lập `exXX/` và không c�
    - `ex17/`: Form đăng ký kiểm tra hợp lệ theo thời gian thực khi nhập (`input`) và khi nhấn **Đăng ký** (`submit`).
    - `ex20/`: Chọn từng nút trong 13 hiệu ứng CSS3 Filter / Transform / SVG Wave để xem biến đổi trực tiếp trên ảnh.
    - `ex22/`: Bấm nút gạt viên thuốc ở góc trên bên phải để chuyển đổi giao diện Sáng / Tối (`:root` / `body.toi`).
-   - `ex25/`–`ex27/`: Cần kết nối Internet để nạp CDN **Bootstrap 6 (`6.0.0-alpha.2`)**; thử thu nhỏ trình duyệt để kiểm tra Drawer (`ex25`), điền & gửi form CLB (`ex26`), hoặc nhấn **Chi tiết** / Accordion (`ex27`).
+   - `ex25/`–`ex30/`: Cần kết nối Internet để nạp CDN **Bootstrap 6 (`6.0.0-alpha.2`)**; thử thu nhỏ trình duyệt để kiểm tra Drawer (`ex25`), điền & gửi form CLB (`ex26`), nhấn **Chi tiết** / Accordion (`ex27`), chuyển slide / tab (`ex28`), bấm phân trang (`ex29`), hoặc kiểm tra Sidebar responsive (`ex30`).
 
-## Danh sách bài tập (`ex01` – `ex27`)
+## Danh sách bài tập (`ex01` – `ex30`)
 
 | Thư mục | Tên bài tập | Mô tả | Tài liệu |
 | :--- | :--- | :--- | :--- |
@@ -63,6 +63,9 @@ Mỗi bài tập nằm trong một thư mục độc lập `exXX/` và không c�
 | `ex25/` | Trang du lịch với Navbar & Grid (Bootstrap 6) | Nâng cấp từ Bootstrap 5.3 lên `6.0.0-alpha.2`, Drawer menu, `md:col-4`, 3 thẻ địa danh & dark mode | [ex25/README.md](ex25/README.md) |
 | `ex26/` | Form đăng ký CLB Lập trình Web (Bootstrap 6) | `form.row.g-5`, `md:col-6`, kiểm tra hợp lệ JS (RegEx mã SV & email), `.alert.theme-success` & dark mode | [ex26/README.md](ex26/README.md) |
 | `ex27/` | Trang sản phẩm du lịch: Card, Dialog & Accordion | Bootstrap 6 `sm:col-6 lg:col-4`, `<dialog>` cập nhật động qua `show.bs.dialog`, `<details name="ac">` | [ex27/README.md](ex27/README.md) |
+| `ex28/` | Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) | `.carousel-overlay`, `data-bs-autoplay="true"`, 3 tab `.nav-pills` + `.tab-content` & dark mode | [ex28/README.md](ex28/README.md) |
+| `ex29/` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) | `table-responsive`, `thead data-bs-theme="dark"`, badge `.theme-*` & phân trang tương tác JS | [ex29/README.md](ex29/README.md) |
+| `ex30/` | Bảng điều khiển quản trị Admin Dashboard | Sidebar `bg-inverse` `230px`, 4 KPI cards (`md:col-3`, `.progress`), `list-group-flush` & dark mode | [ex30/README.md](ex30/README.md) |
 
 ## Minh họa & Demo (Preview)
 

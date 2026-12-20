@@ -37,10 +37,28 @@
     box-shadow: 0 10px 22px var(--kpi-hover-shadow);
 }
 
+a:active,
+button:active {
+    transform: translateY(1px);
+}
+
 a:focus-visible,
 button:focus-visible {
     outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar .nav-link,
+    .kpi-card {
+        transition: none;
+    }
+
+    .kpi-card:hover,
+    a:active,
+    button:active {
+        transform: none;
+    }
 }
 
 @media (max-width: 767px) {

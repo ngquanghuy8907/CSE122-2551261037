@@ -35,6 +35,10 @@
     cursor: pointer;
 }
 
+button:active {
+    transform: translateY(1px);
+}
+
 button:focus-visible,
 summary:focus-visible {
     outline: 2px solid var(--focus-ring);
@@ -42,8 +46,25 @@ summary:focus-visible {
 }
 
 @media (max-width: 575px) {
+    .container {
+        padding-inline: 1rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card,
     .card-img-top {
-        height: 200px;
+        transition: none;
+    }
+
+    .card:hover,
+    .card:hover .card-img-top,
+    button:active {
+        transform: none;
     }
 }
 
